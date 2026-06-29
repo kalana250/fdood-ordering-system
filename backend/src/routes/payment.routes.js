@@ -10,8 +10,8 @@ router.post('/initiate', async (req, res) => {
     const { orderId, amount, firstName, lastName, email, phone, address } = req.body;
 
     // Get credentials from environment variables
-    const merchantId = process.env.PAYHERE_MERCHANT_ID || '1236584';
-    const merchantSecret = process.env.PAYHERE_SECRET || 'Mjc3OTEzMzQ0ODIxNzQwNzAyOTYyNjYzODAwOTgzMTQyNDY1MzY2MQ==';
+    const merchantId = process.env.PAYHERE_MERCHANT_ID || 'your_id';
+    const merchantSecret = process.env.PAYHERE_SECRET || 'your_secret';
     
     // Format amount (must be 2 decimal places)
     const formattedAmount = Number(amount).toFixed(2);
